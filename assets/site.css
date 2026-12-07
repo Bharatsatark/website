@@ -110,3 +110,12 @@ section{scroll-margin-top:12px}
 .doc ul{padding-left:22px;margin:8px 0}
 .doc .meta{color:var(--muted);font-size:15px}
 .doc .back{display:inline-block;margin-bottom:18px}
+
+/* Fraud cards */
+.frauds{background:#F8FAFC}
+.frauds .card{background:#fff;border-width:2px;gap:12px}
+.fraud h3{display:flex;align-items:flex-start;gap:10px}
+.fraud-ic{font-size:24px;line-height:1.2}
+.fraud-row{display:flex;flex-direction:column;gap:2px}
+.fraud-row b{font-size:15px}
+.f-what{color:#B91C1C}.f-safe{color:#15803D}.f-done{color:#C2410C}
